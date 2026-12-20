@@ -2,8 +2,8 @@
   "version": 2,
   "owner": "pillowtalk-Qy",
   "seed": "pillowtalk-Qy",
-  "revision": 150,
-  "updatedOn": "2026-12-19",
+  "revision": 151,
+  "updatedOn": "2026-12-20",
   "fish": [
     {
       "key": "pillowtalk-qy-0-ffc9f3",
@@ -15,13 +15,6 @@
     }
   ],
   "snapshot": {
-    "2025-12-14": 0,
-    "2025-12-15": 0,
-    "2025-12-16": 0,
-    "2025-12-17": 0,
-    "2025-12-18": 0,
-    "2025-12-19": 0,
-    "2025-12-20": 0,
     "2025-12-21": 0,
     "2025-12-22": 0,
     "2025-12-23": 0,
@@ -385,7 +378,8 @@
     "2026-12-16": 0,
     "2026-12-17": 0,
     "2026-12-18": 0,
-    "2026-12-19": 0
+    "2026-12-19": 0,
+    "2026-12-20": 0
   },
   "lastDelta": {},
   "generator": {
@@ -394,8 +388,8 @@
   },
   "proof": {
     "algorithm": "sha256",
-    "sourceDigest": "883feb22a1913c37bf6912bc7907aef31cd6c5d77b363dca07bc5d71a9355dbc",
-    "previousDigest": "828002446401366a1cb1c01e6fd5392de99dca86acc520c9dec2a5a2f78f45cd",
-    "digest": "2c969d4ad09891f47715ce2a7904523f5cd611015337461feb64f02d8bf2b9f4"
+    "sourceDigest": "66c20a655c22c55a4573d0609b5e25f517e5e0922e8d9c580862486cac146f3b",
+    "previousDigest": "2c969d4ad09891f47715ce2a7904523f5cd611015337461feb64f02d8bf2b9f4",
+    "digest": "17b412d8b6701fb3e8f0fa78aef0f03547f92d801138e74fcbe16c3cb972bef8"
   }
 }
